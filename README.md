@@ -1,5 +1,3 @@
-# E-Wallet-System
-
 # 💳 Cat Wallet System (Java Console Application)
 
 A fully functional **E-Wallet system** built using Java, following a structured, phase-based implementation approach (Signup → Login → Transactions → Admin Panel).
