@@ -1,4 +1,4 @@
-# 💳 Cat Wallet System (Java Console Application)
+# E-Wallet System (Java Console Application)
 
 A fully functional **E-Wallet system** built using Java, following a structured, phase-based implementation approach (Signup → Login → Transactions → Admin Panel).
 
@@ -6,9 +6,9 @@ This project simulates a real-world digital wallet with authentication, balance 
 
 ---
 
-## 🚀 Features
+## Features
 
-### 🔐 Authentication
+### Authentication
 
 * User registration with validation:
 
@@ -22,7 +22,7 @@ This project simulates a real-world digital wallet with authentication, balance 
 
 ---
 
-### 👤 User Features
+### User Features
 
 * Deposit money
 * Withdraw money
@@ -34,7 +34,7 @@ This project simulates a real-world digital wallet with authentication, balance 
 
 ---
 
-### 🛠️ Admin Features
+### Admin Features
 
 * View all accounts (tabular format)
 * View all transactions per user
@@ -43,7 +43,7 @@ This project simulates a real-world digital wallet with authentication, balance 
 
 ---
 
-### 🧾 Transaction System
+### Transaction System
 
 * Tracks:
 
@@ -54,7 +54,7 @@ This project simulates a real-world digital wallet with authentication, balance 
 
 ---
 
-### ⚙️ System Features
+### System Features
 
 * Input validation & error handling
 * Role-based access control (Admin / User)
@@ -63,7 +63,7 @@ This project simulates a real-world digital wallet with authentication, balance 
 
 ---
 
-## 🧑‍💻 Default Admin Account
+## Default Admin Account
 
 The system automatically creates an admin account on startup:
 
@@ -96,7 +96,7 @@ src/
 
 ---
 
-## 🧠 Design Overview
+## Design Overview
 
 * **Account** → Core user entity
 * **Wallet** → In-memory storage (Map-based)
@@ -109,25 +109,7 @@ src/
 
 ---
 
-## ▶️ How to Run
-
-1. Clone the repository:
-
-```
-git clone https://github.com/your-username/cat-wallet.git
-```
-
-2. Open in IntelliJ / Eclipse
-
-3. Run:
-
-```
-Main.java
-```
-
----
-
-## 🧪 Example Flow
+## Example Flow
 
 ```
 1. Sign up
@@ -140,7 +122,7 @@ Main.java
 
 ---
 
-## ⚠️ Notes
+## Notes
 
 * Data is stored **in memory only** (no database)
 * Restarting the app will reset all data
@@ -148,17 +130,16 @@ Main.java
 
 ---
 
-## 🌟 Future Improvements
+## Future Improvements
 
 * Persistent storage (File / Database)
-* GUI (JavaFX / Swing)
 * Transaction filtering & search
 * Password encryption
 * REST API version (Spring Boot)
 
 ---
 
-## 📌 Author
+## Author
 
 Developed as part of a structured OOP & system design practice project.
 
